@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T02:22:29.799Z",
+  "generated_at": "2026-12-07T02:35:44.106Z",
   "site": {
     "title": "CMDSPACE Apps",
     "tagline_ko": "커맨드스페이스가 만든 것들",
@@ -196,7 +196,7 @@
       "download_url": "https://github.com/johnfkoo951/CmdPilot/releases/tag/v0.4.0",
       "repo_url": "https://github.com/johnfkoo951/CmdPilot",
       "last_commit": "2026-08-27",
-      "stars": 3,
+      "stars": 4,
       "latest_release": "v0.4.0",
       "url_alive": null,
       "is_private": false,
@@ -344,7 +344,7 @@
       "download_url": "",
       "repo_url": "https://github.com/getagentseal/codeburn",
       "last_commit": "2026-12-05",
-      "stars": 12013,
+      "stars": 12018,
       "latest_release": "desktop-v0.9.28",
       "url_alive": null,
       "is_private": false,
@@ -461,7 +461,7 @@
       "download_url": "",
       "repo_url": "https://github.com/johnfkoo951/cmds-share",
       "last_commit": "2026-11-20",
-      "stars": 25,
+      "stars": 26,
       "latest_release": "2.5.6",
       "url_alive": null,
       "is_private": false,
