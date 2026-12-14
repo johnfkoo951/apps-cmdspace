@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T09:07:47.248Z",
+  "generated_at": "2026-12-14T09:31:48.442Z",
   "site": {
     "title": "CMDSPACE Apps",
     "tagline_ko": "커맨드스페이스가 만든 것들",
@@ -343,8 +343,8 @@
       "docs_url": "",
       "download_url": "",
       "repo_url": "https://github.com/getagentseal/codeburn",
-      "last_commit": "2026-12-13",
-      "stars": 12092,
+      "last_commit": "2026-12-14",
+      "stars": 12100,
       "latest_release": "desktop-v0.9.28",
       "url_alive": null,
       "is_private": false,
