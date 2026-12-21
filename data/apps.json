@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T23:54:13.393Z",
+  "generated_at": "2026-12-21T00:27:00.452Z",
   "site": {
     "title": "CMDSPACE Apps",
     "tagline_ko": "커맨드스페이스가 만든 것들",
@@ -344,7 +344,7 @@
       "download_url": "",
       "repo_url": "https://github.com/getagentseal/codeburn",
       "last_commit": "2026-12-19",
-      "stars": 12144,
+      "stars": 12152,
       "latest_release": "desktop-v0.9.29",
       "url_alive": null,
       "is_private": false,
@@ -374,7 +374,7 @@
       "download_url": "",
       "repo_url": "https://github.com/johnfkoo951/cmds-llm-wiki",
       "last_commit": "2026-12-16",
-      "stars": 108,
+      "stars": 109,
       "latest_release": "v1.15.0",
       "url_alive": true,
       "is_private": false,
@@ -959,7 +959,7 @@
       "download_url": "",
       "repo_url": "https://github.com/Koomook/claude-skill-youtube-kr-subtitle",
       "last_commit": "2025-11-16",
-      "stars": 25,
+      "stars": 26,
       "latest_release": null,
       "url_alive": null,
       "is_private": false,
