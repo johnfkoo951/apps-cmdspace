@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T01:23:44.221Z",
+  "generated_at": "2026-12-26T01:15:25.413Z",
   "site": {
     "title": "CMDSPACE Apps",
     "tagline_ko": "커맨드스페이스가 만든 것들",
@@ -283,7 +283,7 @@
       "docs_url": "",
       "download_url": "",
       "repo_url": "https://github.com/johnfkoo951/plaud-note-manager",
-      "last_commit": "2026-12-19",
+      "last_commit": "2026-12-25",
       "stars": 1,
       "latest_release": null,
       "url_alive": true,
@@ -344,7 +344,7 @@
       "download_url": "",
       "repo_url": "https://github.com/getagentseal/codeburn",
       "last_commit": "2026-12-25",
-      "stars": 12183,
+      "stars": 12189,
       "latest_release": "desktop-v0.9.29",
       "url_alive": null,
       "is_private": false,
@@ -374,7 +374,7 @@
       "download_url": "",
       "repo_url": "https://github.com/johnfkoo951/cmds-llm-wiki",
       "last_commit": "2026-12-21",
-      "stars": 109,
+      "stars": 110,
       "latest_release": "v1.15.0",
       "url_alive": true,
       "is_private": false,
