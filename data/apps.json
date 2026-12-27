@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T01:15:25.413Z",
+  "generated_at": "2026-12-27T00:53:01.935Z",
   "site": {
     "title": "CMDSPACE Apps",
     "tagline_ko": "커맨드스페이스가 만든 것들",
@@ -202,7 +202,7 @@
       "is_private": false,
       "is_archived": false,
       "dirty": null,
-      "stale": false
+      "stale": true
     },
     {
       "name": "cmds-eagle",
@@ -343,8 +343,8 @@
       "docs_url": "",
       "download_url": "",
       "repo_url": "https://github.com/getagentseal/codeburn",
-      "last_commit": "2026-12-25",
-      "stars": 12189,
+      "last_commit": "2026-12-27",
+      "stars": 12194,
       "latest_release": "desktop-v0.9.29",
       "url_alive": null,
       "is_private": false,
