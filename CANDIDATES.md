@@ -1,6 +1,6 @@
 # 카탈로그 드리프트 리포트
 
-> 생성: 2026-12-30T01:53:47.911Z · 모드: `public-only` · 카탈로그 38개 · 신규후보 5개 · 이상 0건
+> 생성: 2026-12-31T01:44:16.542Z · 모드: `public-only` · 카탈로그 38개 · 신규후보 4개 · 이상 0건
 
 이 파일은 `scripts/scan.mjs`가 자동 생성합니다. 새 프로젝트는 `catalog/apps.yaml`(피처링) 또는 `catalog/ignore.yaml`(제외)로 옮기면 다음 스캔부터 사라집니다.
 
@@ -8,11 +8,10 @@
 
 | 프로젝트 | 소스 | 최근 커밋 | 신호 | 판단 이유 |
 |---|---|---|---|---|
-| `DeepTutor` | github | 2026-11-27 | git | 최근 33일 내 커밋된 활성 git 프로젝트 |
-| `elanous` | github | 2026-11-27 | git | 최근 33일 내 커밋된 활성 git 프로젝트 |
-| `joyeondang-online` | github | 2026-11-15 | git | 최근 45일 내 커밋된 활성 git 프로젝트 |
-| `openbot-run` | github | 2026-12-17 | git | 최근 13일 내 커밋된 활성 git 프로젝트 |
-| `sword-continent` | github | 2026-11-15 | git | 최근 45일 내 커밋된 활성 git 프로젝트 |
+| `DeepTutor` | github | 2026-11-27 | git | 최근 34일 내 커밋된 활성 git 프로젝트 |
+| `cmds-bookshelf` | github | 2026-12-31 | git | 최근 0일 내 커밋된 활성 git 프로젝트 |
+| `elanous` | github | 2026-11-27 | git | 최근 34일 내 커밋된 활성 git 프로젝트 |
+| `openbot-run` | github | 2026-12-17 | git | 최근 14일 내 커밋된 활성 git 프로젝트 |
 
 ## ⚠️ 기존 앱 이상 (알림 대상)
 
@@ -30,7 +29,7 @@ _없음._
 
 </details>
 
-<details><summary>스킵된 후보 (저신호) 35개</summary>
+<details><summary>스킵된 후보 (저신호) 37개</summary>
 
 - `Doit_R` — 배포/앱 신호 없음 (저신호)
 - `LDA` — 배포/앱 신호 없음 (저신호)
@@ -48,6 +47,7 @@ _없음._
 - `defuddle` — 배포/앱 신호 없음 (저신호)
 - `hermes-agent` — 배포/앱 신호 없음 (저신호)
 - `johnfkoo951.github.io` — 배포/앱 신호 없음 (저신호)
+- `joyeondang-online` — 배포/앱 신호 없음 (저신호)
 - `kordoc` — 배포/앱 신호 없음 (저신호)
 - `kr-book-info-plugin` — 배포/앱 신호 없음 (저신호)
 - `obsidian-plugin-test` — 배포/앱 신호 없음 (저신호)
@@ -66,6 +66,7 @@ _없음._
 - `rsm` — 배포/앱 신호 없음 (저신호)
 - `simple-obsidian-plugin` — 배포/앱 신호 없음 (저신호)
 - `streamlit-example` — 배포/앱 신호 없음 (저신호)
+- `sword-continent` — 배포/앱 신호 없음 (저신호)
 - `synch` — 배포/앱 신호 없음 (저신호)
 
 </details>
